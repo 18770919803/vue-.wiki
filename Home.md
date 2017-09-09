@@ -18,14 +18,14 @@
       #最新稳定版。
        $ npm install vue
       # 再安装vue-cli,vue命令行工具，命令：，全局安装 vue-cli。
-      $ npm install --global vue-cli      
+       $ npm install --global vue-cli      
       ![安装成功图](G:\vue\img\vue.PNG)
       # 创建一个基于 webpack 模板的新项目，会叫你取项目名字之类的，不用管，默认按enter键，一直下一步即可。
-      $ vue init webpack my-project
+       $ vue init webpack my-project
       ![创建项目](G:\vue\img\create-project.PNG)
       # 安装依赖，走你
-     $ cd my-project
-      $ npm install
-      $ npm run dev
+       $ cd my-project
+       $ npm install
+       $ npm run dev
 
 
